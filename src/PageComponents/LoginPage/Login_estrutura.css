@@ -1,0 +1,735 @@
+.papel-parede {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #DBF7F5;
+}
+
+.formulario {
+  display: flex;
+  background-color: white;
+  color: black;
+  border: solid 2px black;
+}
+
+input {
+  border: solid 1px black;
+  background-color: rgba(243, 254, 248, 0.4);
+}
+input:focus {
+  background-color: rgba(179, 188, 183, 0.4);
+  outline: none;
+}
+
+a {
+  color: rgba(197, 6, 6, 1);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+  color: rgba(197, 6, 6, 1);
+  transform: translateY(-2px);
+}
+a:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.esqueci-senha {
+  display: flex;
+  text-align: center;
+}
+
+.botao-login, .botao-cadastro {
+  background-color: rgba(1, 157, 83, 1);
+  color: white;
+  border: solid 2px rgba(51, 215, 141, 1);
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+  font-family: 'Poppins', sans-serif;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.botao-login:hover {
+  opacity: 1;
+  background-color: rgba(6, 140, 173, 1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+.botao-login:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.lembrar-de-mim {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+.lembrar-de-mim input {
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container-senha {
+  position: relative;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+.container-senha input {
+  box-sizing: border-box;
+  background-color: rgba(243, 254, 248, 0.4);
+}
+
+.botao-olho {
+  position: absolute;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(51, 215, 141, 1);
+}
+.botao-olho i {
+  display: inline-block;
+  pointer-events: none;
+}
+
+@media (max-width: 360px) {
+  /* Estilos para celulares pequenos */
+ .papel-parede {
+    min-height: 100vh;
+    width: auto;
+    flex-direction: column;
+  }
+
+  .formulario {
+    width: 85%;
+    max-width: 360px;
+    position: static;
+    padding: 25px;
+  }
+
+  input[type="text"], input[type="email"], input[type="password"] {
+    margin: 20px 0 25px 0;
+    padding: 15px;
+  }
+
+  a {
+    margin-left: 10px;
+  }
+
+  .esqueci-senha {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+
+  .botao-login, .botao-cadastro {
+    padding: 10px 100px;
+    width: 100%;
+    opacity: 0.8;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  input[type="checkbox"] {
+    margin: 0;
+    padding: 0;
+  }
+
+  .lembrar-de-mim{
+    gap: 15px;
+  }
+  .lembrar-de-mim input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .logo-login {
+    margin-bottom: 20px;
+  }
+
+  img {
+    width: 120px;
+    height: auto;
+  }
+
+  b {
+    font-size: 16px;
+  }
+
+  .container-senha {
+    gap: 8px;
+    width: 100%;
+  }
+
+  .botao-olho {
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 6px;
+    height: 32px;
+    width: 32px;
+    z-index: 5;
+    line-height: 0;
+  }
+  .botao-olho:hover {
+    opacity: 0.7;
+  }
+  .botao-olho i {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 361px) and (max-width: 480px) {
+  /* Estilos para celulares médios */
+  .papel-parede {
+    min-height: 100vh;
+    width: auto;
+    flex-direction: column;
+  }
+
+  .formulario {
+    width: 85%;
+    max-width: 480px;
+    position: static;
+    padding: 25px;
+  }
+
+  input[type="text"], input[type="email"], input[type="password"] {
+    margin: 20px 0 25px 0;
+    padding: 15px;
+  }
+
+  a {
+    margin-left: 10px;
+  }
+
+  .esqueci-senha {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+
+  .botao-login, .botao-cadastro {
+    padding: 10px 100px;
+    width: 100%;
+    opacity: 0.8;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  input[type="checkbox"] {
+    margin: 0;
+    padding: 0;
+  }
+
+  .lembrar-de-mim{
+    gap: 15px;
+  }
+  .lembrar-de-mim input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .logo-login {
+    margin-bottom: 20px;
+  }
+
+  img {
+    width: 140px;
+    height: auto;
+  }
+
+  b {
+    font-size: 16px;
+  }
+
+  .container-senha {
+    gap: 8px;
+    width: 100%;
+  }
+
+  .botao-olho {
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 6px;
+    height: 32px;
+    width: 32px;
+    z-index: 5;
+    line-height: 0;
+  }
+  .botao-olho:hover {
+    opacity: 0.7;
+  }
+  .botao-olho i {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  /* Estilos para celulares grandes */
+  .papel-parede {
+    min-height: 100vh;
+    width: auto;
+    flex-direction: column;
+  }
+
+  .formulario {
+    width: 85%;
+    max-width: 480px;
+    position: static;
+    padding: 25px;
+  }
+
+  input[type="text"], input[type="email"], input[type="password"] {
+    margin: 20px 0 25px 0;
+    padding: 15px;
+  }
+
+  a {
+    margin-left: 10px;
+  }
+
+  .esqueci-senha {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+
+  .botao-login, .botao-cadastro {
+    padding: 10px 100px;
+    width: 100%;
+    opacity: 0.8;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  input[type="checkbox"] {
+    margin: 0;
+    padding: 0;
+  }
+
+  .lembrar-de-mim{
+    gap: 15px;
+  }
+  .lembrar-de-mim input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .logo-login {
+    margin-bottom: 20px;
+  }
+
+  img {
+    width: 140px;
+    height: auto;
+  }
+
+  b {
+    font-size: 16px;
+  }
+
+  .container-senha {
+    gap: 8px;
+    width: 100%;
+  }
+
+  .botao-olho {
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 6px;
+    height: 32px;
+    width: 32px;
+    z-index: 5;
+    line-height: 0;
+  }
+  .botao-olho:hover {
+    opacity: 0.7;
+  }
+  .botao-olho i {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Estilos para tablets em retrato */
+  .papel-parede {
+    min-height: 100vh;
+    width: auto;
+  }
+
+  .formulario {
+    width: 100%;
+    max-width: 768px;
+    position: static;
+    padding: 35px;
+    margin-right: 100px;
+  }
+
+  input[type="text"], input[type="email"], input[type="password"] {
+    margin: 20px 0 25px 0;
+    padding: 15px;
+  }
+
+  a {
+    margin-left: 10px;
+  }
+
+  .esqueci-senha {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+
+  .botao-login, .botao-cadastro {
+    padding: 10px 100px;
+    width: 100%;
+    opacity: 0.8;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  input[type="checkbox"] {
+    margin: 0;
+    padding: 0;
+  }
+
+  .lembrar-de-mim{
+    gap: 15px;
+  }
+  .lembrar-de-mim input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .logo-login {
+    margin-right: 0px;
+  }
+
+  img {
+    width: 250px;
+    height: auto;
+  }
+
+  b {
+    font-size: 16px;
+  }
+
+  .container-senha {
+    gap: 8px;
+    width: 100%;
+  }
+
+  .botao-olho {
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 6px;
+    height: 32px;
+    width: 32px;
+    z-index: 5;
+    line-height: 0;
+  }
+  .botao-olho:hover {
+    opacity: 0.7;
+  }
+  .botao-olho i {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1280px) {
+  /* Estilos para tablets em paisagem */
+  .papel-parede {
+    min-height: 100vh;
+    width: auto;
+  }
+
+  .formulario {
+    width: 100%;
+    max-width: 768px;
+    position: static;
+    padding: 40px;
+    margin-right: 100px;
+  }
+
+  input[type="text"], input[type="email"], input[type="password"] {
+    margin: 25px 0 35px 0;
+    padding: 20px;
+  }
+
+  a {
+    margin-left: 10px;
+  }
+
+  .esqueci-senha {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+
+  .botao-login, .botao-cadastro {
+    padding: 10px 100px;
+    width: 100%;
+    opacity: 0.8;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  input[type="checkbox"] {
+    margin: 0;
+    padding: 0;
+  }
+
+  .lembrar-de-mim{
+    gap: 15px;
+  }
+  .lembrar-de-mim input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .logo-login {
+    margin-right: 0px;
+  }
+
+  img {
+    width: 250px;
+    height: auto;
+  }
+
+  b {
+    font-size: 16px;
+  }
+
+  .container-senha {
+    gap: 8px;
+    width: 100%;
+  }
+
+  .botao-olho {
+    right: 15px;
+    top: 48%;
+    transform: translateY(-50%);
+    padding: 8px;
+    height: 35px;
+    width: 35px;
+    z-index: 5;
+    line-height: 0;
+  }
+  .botao-olho:hover {
+    opacity: 0.7;
+  }
+  .botao-olho i {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1281px) and (max-width: 1440px) {
+  /* Estilos para desktops comuns */
+  .papel-parede {
+    min-height: 100vh;
+    width: auto;
+  }
+
+  .formulario {
+    width: 100%;
+    max-width: 768px;
+    position: static;
+    padding: 40px;
+    margin-right: 100px;
+  }
+
+  input[type="text"], input[type="email"], input[type="password"] {
+    margin: 25px 0 35px 0;
+    padding: 20px;
+  }
+
+  a {
+    margin-left: 10px;
+  }
+
+  .esqueci-senha {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+
+  .botao-login, .botao-cadastro {
+    padding: 10px 100px;
+    width: 100%;
+    opacity: 0.8;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  input[type="checkbox"] {
+    margin: 0;
+    padding: 0;
+  }
+
+  .lembrar-de-mim{
+    gap: 15px;
+  }
+  .lembrar-de-mim input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .logo-login {
+    margin-right: 0px;
+  }
+
+  img {
+    width: 350px;
+    height: auto;
+  }
+
+  b {
+    font-size: 16px;
+  }
+
+  .container-senha {
+    gap: 8px;
+    width: 100%;
+  }
+
+  .botao-olho {
+    right: 15px;
+    top: 48%;
+    transform: translateY(-50%);
+    padding: 8px;
+    height: 35px;
+    width: 35px;
+    z-index: 5;
+    line-height: 0;
+  }
+  .botao-olho:hover {
+    opacity: 0.7;
+  }
+  .botao-olho i {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1441px) {
+  /* Estilos para desktops grandes */
+  .papel-parede {
+    min-height: 100vh;
+    width: auto;
+  }
+
+  .formulario {
+    width: 100%;
+    max-width: 768px;
+    position: static;
+    padding: 40px;
+    margin-right: 100px;
+  }
+
+  input[type="text"], input[type="email"], input[type="password"] {
+    margin: 25px 0 35px 0;
+    padding: 20px;
+  }
+
+  a {
+    margin-left: 10px;
+  }
+
+  .esqueci-senha {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+
+  .botao-login, .botao-cadastro {
+    padding: 10px 100px;
+    width: 100%;
+    opacity: 0.8;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  input[type="checkbox"] {
+    margin: 0;
+    padding: 0;
+  }
+
+  .lembrar-de-mim{
+    gap: 15px;
+  }
+  .lembrar-de-mim input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .logo-login {
+    margin-right: 0px;
+  }
+
+  img {
+    width: 350px;
+    height: auto;
+  }
+
+  b {
+    font-size: 16px;
+  }
+
+  .container-senha {
+    gap: 8px;
+    width: 100%;
+  }
+
+  .botao-olho {
+    right: 15px;
+    top: 48%;
+    transform: translateY(-50%);
+    padding: 8px;
+    height: 35px;
+    width: 35px;
+    z-index: 5;
+    line-height: 0;
+  }
+  .botao-olho:hover {
+    opacity: 0.7;
+  }
+  .botao-olho i {
+    font-size: 16px;
+  }
+}
